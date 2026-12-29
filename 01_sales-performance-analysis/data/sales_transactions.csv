@@ -1,13 +1,13 @@
 order_date,region,customer,category,units_sold,unit_price,unit_cost,revenue,cost,gross_profit
-2026-01-05,North,Cafe Aroma,Beverages,120,45,80,5400,9600,-4200
-2026-01-08,South,Urban Dine,Beverages,90,42,75,3780,6750,-2970
-2026-01-12,West,Lakeview Cafe,Food,65,28,50,1820,3250,-1430
-2026-01-18,North,Cafe Aroma,Food,80,35,60,2800,4800,-2000
-2026-02-02,East,Metro Bistro,Beverages,140,48,90,6720,12600,-5880
-2026-02-07,South,Urban Dine,Food,75,32,55,2400,4125,-1725
-2026-02-11,West,Lakeview Cafe,Beverages,110,43,80,4730,8800,-4070
-2026-02-19,East,Metro Bistro,Food,95,34,70,3230,6650,-3420
-2026-03-03,North,Cafe Aroma,Beverages,130,46,85,5980,11050,-5070
-2026-03-09,South,Urban Dine,Beverages,105,44,78,4620,8190,-3570
-2026-03-14,West,Lakeview Cafe,Food,70,29,52,2030,3640,-1610
-2026-03-22,East,Metro Bistro,Beverages,150,49,95,7350,14250,-6900
+2026-01-05,North,Cafe Aroma,Beverages,120,45,20,5400,2400,3000
+2026-01-08,South,Urban Dine,Beverages,90,42,18,3780,1620,2160
+2026-01-12,West,Lakeview Cafe,Food,65,28,15,1820,975,845
+2026-01-18,North,Cafe Aroma,Food,80,35,22,2800,1760,1040
+2026-02-02,East,Metro Bistro,Beverages,140,48,25,6720,3500,3220
+2026-02-07,South,Urban Dine,Food,75,32,16,2400,1200,1200
+2026-02-11,West,Lakeview Cafe,Beverages,110,43,21,4730,2310,2420
+2026-02-19,East,Metro Bistro,Food,95,34,18,3230,1710,1520
+2026-03-03,North,Cafe Aroma,Beverages,130,46,24,5980,3120,2860
+2026-03-09,South,Urban Dine,Beverages,105,44,20,4620,2100,2520
+2026-03-14,West,Lakeview Cafe,Food,70,29,16,2030,1120,910
+2026-03-22,East,Metro Bistro,Beverages,150,49,26,7350,3900,3450

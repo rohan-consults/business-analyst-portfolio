@@ -24,9 +24,11 @@ How do revenue and gross profit vary by month, region, customer and product cate
 
 ## Initial findings from the supplied synthetic data
 - Total revenue: ₹50,860
-- Gross profit: ₹-42,845
+- Total cost: ₹25,715
+- Gross profit: ₹25,145
+- Gross margin: 49.44%
 - Highest revenue region: East (₹17,300)
-- Highest gross-profit category: Food (₹-10,185)
+- Highest gross-profit category: Beverages (₹19,630)
 
 These are findings from the sample data only; do not present them as real business results.
 
